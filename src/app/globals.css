@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --bg-ivory: #faf9f6;
+  --ink-primary: #111827;
+  --ink-secondary: #57534e;
+  --border-stone: #e7e5e4;
+  --brand-emerald: #059669;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--ink-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+}
+
+/* Emil Kowalski Design Engineering Motion Tokens */
+.ease-emil {
+  transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.btn-press {
+  transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1),
+    background-color 140ms cubic-bezier(0.23, 1, 0.32, 1),
+    border-color 140ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.btn-press:active {
+  transform: scale(0.97);
+}
+
+.card-lift {
+  transition: transform 220ms cubic-bezier(0.23, 1, 0.32, 1),
+    border-color 220ms cubic-bezier(0.23, 1, 0.32, 1),
+    box-shadow 220ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.card-lift:hover {
+  transform: translateY(-2px);
+  border-color: #a8a29e;
+  box-shadow: 0 12px 28px -12px rgba(17, 24, 39, 0.1);
+}
+
+@keyframes modalEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-enter {
+  animation: modalEnter 260ms cubic-bezier(0.23, 1, 0.32, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-press,
+  .card-lift,
+  .animate-enter {
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
+  }
+}
