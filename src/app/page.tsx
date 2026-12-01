@@ -198,12 +198,12 @@ export default function PickRadarLandingPage() {
       {/* 1. Navbar */}
       <header className="sticky top-0 z-40 border-b border-stone-200/80 bg-[#FAF9F6]/90 backdrop-blur-md">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
-          <a href="#" className="flex items-center gap-2">
-            <span className="w-8 h-8 rounded-lg bg-emerald-700 text-white flex items-center justify-center">
+          <a href="#" className="flex items-center gap-2 shrink-0 whitespace-nowrap">
+            <span className="w-8 h-8 rounded-lg bg-emerald-700 text-white flex items-center justify-center shrink-0">
               <Radar className="w-4 h-4" />
             </span>
-            <span className="font-extrabold text-lg tracking-tight text-gray-900">
-              PickRadar <span className="text-emerald-700">选品雷达</span>
+            <span className="font-extrabold text-base sm:text-lg tracking-tight text-gray-900">
+              PickRadar <span className="text-emerald-700 hidden sm:inline">选品雷达</span>
             </span>
           </a>
 
@@ -224,7 +224,7 @@ export default function PickRadarLandingPage() {
 
           <a
             href="#pricing"
-            className="btn-press rounded-xl bg-gray-900 hover:bg-gray-800 px-4 py-2 text-sm font-semibold text-white"
+            className="btn-press whitespace-nowrap shrink-0 rounded-xl bg-gray-900 hover:bg-gray-800 px-3.5 sm:px-4 py-2 text-xs sm:text-sm font-semibold text-white"
           >
             免费开始测款
           </a>
